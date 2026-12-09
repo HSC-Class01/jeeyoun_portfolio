@@ -69,11 +69,6 @@ body{background:#eee9db}
   color: #173a68;
 }
 
-.certificate-course-name {
-  text-decoration: underline;
-  text-underline-offset: .22em;
-}
-
 .certificate-course-link:hover {
   color: var(--navy);
   text-decoration: none;
