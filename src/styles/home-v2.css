@@ -50,16 +50,32 @@ body{background:#eee9db}
 
 .section-jump a{min-width:0;line-height:1.45}.section-jump span{flex-shrink:0}
 .certifications-section{background:#eee9db}
-.certifications-section .certificate-preview{display:block;grid-column:1;grid-row:2;background:#fff;box-shadow:16px 24px 40px rgba(13,38,72,.18);transform:perspective(1100px) rotateY(-5deg)}
-.certifications-section .section-narrative{grid-column:2;grid-row:2;min-width:0}
-.certifications-section .content-title{font-size:clamp(1.8rem,3vw,3rem)}
-@media(max-width:720px){.section-jump a:last-child{grid-column:1/-1}.certifications-section .certificate-preview{margin-bottom:38px;transform:none}.certifications-section h2{font-size:clamp(2.1rem,9vw,3.8rem)}}
-@media(prefers-reduced-motion:reduce){.certifications-section .certificate-preview{transform:none}}
+@media(max-width:720px){.section-jump a:last-child{grid-column:1/-1}.certifications-section h2{font-size:clamp(2.1rem,9vw,3.8rem)}}
 
-.library-section.activities-section {
-  background: #e4e5e5;
+.library-section.activities-section,
+.library-section.certifications-section {
   grid-template-columns: minmax(0, 1fr);
   min-height: 0;
+}
+
+.activities-section {
+  background: #e4e5e5;
+}
+
+.certificate-courses {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+  color: #173a68;
+}
+
+.certificate-course-name {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+.certificate-course-link:hover {
+  color: var(--navy);
+  text-decoration: none;
 }
 
 .activities-section .section-heading {
@@ -75,6 +91,12 @@ body{background:#eee9db}
   list-style: none;
 }
 
+.activity-card-link,
+.certificate-course-link {
+  color: #173a68;
+  font: normal clamp(1.05rem, 1.65vw, 1.6rem)/1.3 var(--sans);
+}
+
 .activity-card-link {
   display: flex;
   align-items: center;
@@ -84,8 +106,6 @@ body{background:#eee9db}
   border: 1px solid rgba(18, 51, 97, .15);
   background: #f1f0e9;
   box-shadow: 8px 12px 24px rgba(21, 45, 79, .11);
-  color: #173a68;
-  font: normal clamp(1.05rem, 1.65vw, 1.6rem)/1.3 var(--sans);
   transition: transform .25s, box-shadow .25s;
 }
 
@@ -94,7 +114,8 @@ body{background:#eee9db}
   box-shadow: 10px 15px 27px rgba(21, 45, 79, .15);
 }
 
-.activity-card-arrow {
+.activity-card-arrow,
+.certificate-course-arrow {
   font: normal .85em/1 var(--sans);
 }
 
