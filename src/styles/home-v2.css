@@ -85,7 +85,7 @@ body{background:#eee9db}
   background: #f1f0e9;
   box-shadow: 8px 12px 24px rgba(21, 45, 79, .11);
   color: #173a68;
-  font: normal clamp(1.05rem, 1.65vw, 1.6rem)/1.3 var(--serif);
+  font: normal clamp(1.05rem, 1.65vw, 1.6rem)/1.3 var(--sans);
   transition: transform .25s, box-shadow .25s;
 }
 
