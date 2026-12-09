@@ -64,7 +64,8 @@ body{background:#eee9db}
 
 .certificate-courses {
   margin: 0;
-  padding-inline-start: 1.25rem;
+  padding: 0;
+  list-style: none;
   color: #173a68;
 }
 
